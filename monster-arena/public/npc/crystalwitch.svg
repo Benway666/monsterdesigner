@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 160 160">
+  <rect width="160" height="160" fill="#0a0a0f" rx="4"/>
+  <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <!-- Crystal growths background -->
+  <polygon points="30,140 40,80 50,140" fill="#6622aa" opacity="0.5"/>
+  <polygon points="110,140 120,70 130,140" fill="#6622aa" opacity="0.5"/>
+  <polygon points="50,140 55,100 60,140" fill="#8833cc" opacity="0.4"/>
+  <polygon points="100,140 105,95 110,140" fill="#8833cc" opacity="0.4"/>
+  <!-- Body -->
+  <rect x="58" y="72" width="44" height="60" fill="#4a1a7a" rx="4"/>
+  <!-- Crystal shards on body -->
+  <polygon points="58,90 48,72 58,78" fill="#bf5fff"/>
+  <polygon points="58,105 44,88 58,95" fill="#9944dd"/>
+  <polygon points="102,90 112,72 102,78" fill="#bf5fff"/>
+  <polygon points="102,105 116,88 102,95" fill="#9944dd"/>
+  <polygon points="70,72 75,52 80,72" fill="#bf5fff"/>
+  <polygon points="80,72 85,48 90,72" fill="#dd77ff"/>
+  <!-- Head -->
+  <ellipse cx="80" cy="58" rx="20" ry="22" fill="#5a2a8a"/>
+  <!-- Crystal crown -->
+  <polygon points="65,42 68,24 72,42" fill="#bf5fff" filter="url(#glow)"/>
+  <polygon points="75,40 80,20 85,40" fill="#dd77ff" filter="url(#glow)"/>
+  <polygon points="88,42 92,26 95,42" fill="#bf5fff" filter="url(#glow)"/>
+  <!-- Eyes -->
+  <ellipse cx="72" cy="55" rx="5" ry="6" fill="#ff41b4" filter="url(#glow)"/>
+  <ellipse cx="88" cy="55" rx="5" ry="6" fill="#ff41b4" filter="url(#glow)"/>
+  <ellipse cx="72" cy="55" rx="2" ry="3" fill="white"/>
+  <ellipse cx="88" cy="55" rx="2" ry="3" fill="white"/>
+  <!-- Mouth shard -->
+  <polygon points="75,67 80,74 85,67" fill="#bf5fff" opacity="0.8"/>
+  <!-- Legs -->
+  <rect x="62" y="128" width="14" height="20" fill="#4a1a7a" rx="2"/>
+  <rect x="84" y="128" width="14" height="20" fill="#4a1a7a" rx="2"/>
+  <!-- Crystal feet -->
+  <polygon points="60,148 68,138 76,148" fill="#bf5fff"/>
+  <polygon points="84,148 92,138 100,148" fill="#bf5fff"/>
+</svg>

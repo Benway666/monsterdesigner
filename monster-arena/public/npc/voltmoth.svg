@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 160 160">
+  <rect width="160" height="160" fill="#0a0a0f" rx="4"/>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <!-- Wings left -->
+  <ellipse cx="35" cy="80" rx="32" ry="50" fill="#00d4ff" opacity="0.25"/>
+  <ellipse cx="35" cy="80" rx="22" ry="38" fill="#00d4ff" opacity="0.2"/>
+  <!-- Wings right -->
+  <ellipse cx="125" cy="80" rx="32" ry="50" fill="#00d4ff" opacity="0.25"/>
+  <ellipse cx="125" cy="80" rx="22" ry="38" fill="#00d4ff" opacity="0.2"/>
+  <!-- Wing veins -->
+  <line x1="80" y1="80" x2="20" y2="45" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+  <line x1="80" y1="80" x2="15" y2="90" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+  <line x1="80" y1="80" x2="140" y2="45" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+  <line x1="80" y1="80" x2="145" y2="90" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+  <!-- Body -->
+  <ellipse cx="80" cy="80" rx="22" ry="35" fill="#0055aa"/>
+  <ellipse cx="80" cy="80" rx="14" ry="26" fill="#0077cc"/>
+  <!-- Abdomen segments -->
+  <rect x="68" y="95" width="24" height="6" fill="#0055aa" rx="2"/>
+  <rect x="68" y="104" width="24" height="6" fill="#004488" rx="2"/>
+  <rect x="68" y="113" width="24" height="6" fill="#003366" rx="2"/>
+  <!-- Eyes -->
+  <circle cx="68" cy="65" r="8" fill="#00d4ff" filter="url(#glow)"/>
+  <circle cx="92" cy="65" r="8" fill="#00d4ff" filter="url(#glow)"/>
+  <circle cx="68" cy="65" r="4" fill="white"/>
+  <circle cx="92" cy="65" r="4" fill="white"/>
+  <!-- Antennae -->
+  <line x1="72" y1="55" x2="55" y2="28" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="88" y1="55" x2="105" y2="28" stroke="#00d4ff" stroke-width="2"/>
+  <circle cx="55" cy="28" r="4" fill="#00d4ff" filter="url(#glow)"/>
+  <circle cx="105" cy="28" r="4" fill="#00d4ff" filter="url(#glow)"/>
+  <!-- Static arcs -->
+  <path d="M 25 70 Q 40 60 30 80" stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.8"/>
+  <path d="M 135 70 Q 120 60 130 80" stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.8"/>
+</svg>
